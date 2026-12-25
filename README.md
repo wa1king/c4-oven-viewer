@@ -1,5 +1,5 @@
 # C4 · 工程审图台
 
-[打开查看器](https://wa1king.github.io/c4-oven-viewer/)
+[打开查看器](https://wa1king.github.io/c4-oven-viewer/) · [爆炸图](https://wa1king.github.io/c4-oven-viewer/?explode=full) · [渲染图](https://wa1king.github.io/c4-oven-viewer/?gallery=full)
 
-浏览器解密后查看。访问口令另行保管，请勿提交到仓库或写在链接中。用于冷态机械评审，未获投产批准。
+公开访问，可下载模型和图纸。仅供冷态机械评审，未获投产批准。

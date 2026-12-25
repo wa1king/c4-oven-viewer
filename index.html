@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>C4 · 工程审图台</title>
+<style id="cover">
+*{box-sizing:border-box}
+body{margin:0;color:#132f39;font:15px "Segoe UI","Microsoft YaHei",sans-serif;background:radial-gradient(#bed0d485 .8px,transparent 1px) 0 0/22px 22px,#edf3f5}
+main{display:grid;min-height:100vh;min-height:100dvh;place-items:center;padding:22px}
+section{background:white;width:min(100%,440px);border:1px solid #cfdee2;box-shadow:0 15px 60px #17364012;border-radius:14px;overflow:hidden}
+header{display:flex;align-items:center;gap:12px;background:#112832;color:white;padding:20px 30px}header b{font-size:18px;letter-spacing:1px}header span{margin-left:auto;color:#8bd6ca;letter-spacing:.1em;font:12px Consolas,monospace}
+form{padding:31px 30px 28px}h1{font-size:24px;margin:0 0 8px}p{line-height:1.7;font-size:14px;color:#56717e;margin:0 0 23px}label{font-size:13px;font-weight:600;display:block;margin-bottom:8px}
+input,button{border-radius:6px;font:inherit;width:100%;height:45px}input{border:1px solid #aabfc8;padding:0 12px;font-size:16px}input:focus{outline:2px solid #0c7874;outline-offset:1px}button{border:0;background:#096e69;font-weight:600;color:white;cursor:pointer;margin:17px 0 0}button:hover{background:#075654}button:disabled{opacity:.75;cursor:progress}#hint{margin:13px 0 0;line-height:1.6;font-size:12px}#hint.err{color:#ab3b1f}
+</style>
+</head>
+<body>
+<main><section>
+<header><svg width="32" height="32" viewBox="0 0 36 36" fill="none"><path d="M18 2 32 10 18 18 4 10Z" fill="#a6ede3"/><path d="M4 13 16 20 16 34 4 27Z" fill="#3ac6ba"/><path d="M32 13 20 20 20 34 32 27Z" fill="#65ded0"/><path d="M18 6 25 10 18 14 11 10Z" fill="#142b35"/></svg><b>C4 工程审图台</b><span>REV F</span></header>
+<form id="unlock">
+<h1>打开审图台</h1>
+<p>输入共享口令查看三维装配、工程图纸与零件清单。</p>
+<label for="pass">访问口令</label><input id="pass" required type="password" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="请输入访问口令">
+<button type="submit">解锁查看</button>
+<p id="hint" role="status">资料在本机浏览器解密，刷新网页后需重新输入口令。</p>
+</form>
+</section></main>
+<script src="./gate.js?4e5a2ebd9d1b62a9fbc417022098"></script>
+</body></html>

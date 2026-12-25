@@ -1,7 +1,7 @@
 (()=>{
 'use strict'
 const enc=new TextEncoder(),dec=new TextDecoder()
-const cfg={"start":"4e5a2ebd9d1b62a9fbc417022098","iterations":600000,"salt":"K0/vsmTDTJZTkXepSeSL4g=="}
+const cfg={"start":"92b2c1cdb916f113b7d22495f8a6","iterations":600000,"salt":"K0/vsmTDTJZTkXepSeSL4g=="}
 const form=document.getElementById('unlock'),field=document.getElementById('pass'),hint=document.getElementById('hint'),go=form.querySelector('button')
 if(document.location.protocol!=='https:'&&location.hostname!=='127.0.0.1'){go.disabled=true;hint.textContent='请通过 HTTPS 打开审图台。';return}
 function execute(js){const script=document.createElement('script');script.textContent=js;document.head.appendChild(script);script.remove()}
